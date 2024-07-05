@@ -1,1 +1,1 @@
-Welcome to the conceptxlib wiki!
+`conceptxlib` is a Lua library designed for managing a list of student records. It provides functions to fetch all student data, fetch student data by ID, and fetch student data by name. This library is useful for educational software that needs to manage and retrieve student information efficiently.
